@@ -1,4 +1,4 @@
-24665171375291970
+24682508174068518
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -64666,6 +64666,13 @@ Library
 12
 4
 Library
+7448258022
+
+
+0
+4
+4
+Library
 0.1hole
 
 
@@ -64721,6 +64728,13 @@ Library
 0
 1
 1
+Library
+860010572002
+<B>WCAP-ATG8</B><BR> Aluminium Electrolytic Capacitors,5X11X2X0.5(DiameterXLengthX PitchXØPin)
+
+0
+2
+2
 Library
 860020575013
 
@@ -64778,6 +64792,13 @@ Capacitor
 2
 2
 Library
+B32923C3225M000
+
+
+0
+2
+2
+Library
 B32923C__26.5_x_12_
 B32923C_(26.5_x_12)
 Capacitor
@@ -64798,6 +64819,13 @@ Integrated Circuit
 0
 6
 6
+Library
+C40
+
+
+0
+4
+1
 Library
 C40-058-VE+GBJ+TO247-2+TO247-4
 
@@ -64844,6 +64872,13 @@ Library
 CAPPRD1000W190D2250H4200
 22*40mm-
 Capacitor Polarised
+0
+2
+2
+Library
+CAP_942_46.0LX29.5DX1.2WIRE_CND
+
+942C20P15K-F 
 0
 2
 2
@@ -64925,12 +64960,33 @@ DO214AC PACKAGE. MONODIRECTIONAL.
 2
 2
 Library
+ELG158M250AT6AA
+
+
+0
+2
+2
+Library
+GBJ_MCC
+
+GBJ3510-BP 
+0
+4
+4
+Library
 HFBR-2412TCZ
 HFBR-2412TCZ
 Integrated Circuit
 0
 8
 8
+Library
+IE2424S
+IE2424S-1
+Power Supply
+0
+4
+4
 Library
 IF-D95
 
@@ -64966,6 +65022,13 @@ ACM7060-701-2PL-TL01
 0
 4
 4
+Library
+IND_ATCA-08-471M-V
+
+
+0
+2
+2
 Library
 IND_B82727E6503A040
 
@@ -65061,6 +65124,13 @@ Library
 PR03000201003JAC00
 PR03000201003JAC00
 Resistor
+0
+2
+2
+Library
+PTCTL4MR500SBE
+PTCTL4MR500SBE-2
+Thermistor
 0
 2
 2

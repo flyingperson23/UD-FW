@@ -181,6 +181,7 @@
         0.0,
         0.2,
         0.3,
+        0.4,
         0.5,
         1.0,
         2.0
@@ -449,7 +450,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "AD1.0.kicad_pro",
+    "filename": "UD2.11.kicad_pro",
     "version": 1
   },
   "net_settings": {
