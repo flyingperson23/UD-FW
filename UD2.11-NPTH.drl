@@ -1,11 +1,11 @@
 M48
-; DRILL file {KiCad 8.0.4} date 2025-01-07T23:34:47-0500
-; FORMAT={-:-/ absolute / inch / decimal}
-; #@! TF.CreationDate,2025-01-07T23:34:47-05:00
-; #@! TF.GenerationSoftware,Kicad,Pcbnew,8.0.4
+; DRILL file KiCad 10.0.8-1.fc44 date 2026-12-18T01:27:55
+; FORMAT={-:-/ absolute / metric / decimal}
+; #@! TF.CreationDate,2026-12-18T01:27:55-05:00
+; #@! TF.GenerationSoftware,Kicad,Pcbnew,10.0.8-1.fc44
 ; #@! TF.FileFunction,NonPlated,1,4,NPTH
 FMAT,2
-INCH
+METRIC
 %
 G90
 G05

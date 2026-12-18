@@ -566,7 +566,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "",
+    "bom_export_filename": "UD2.11.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -772,7 +772,7 @@
         "uuid": "2f3d174d-301f-4585-be9c-074986867b09"
       }
     ],
-    "used_designators": "#PWR11,#PWR34,#PWR40,#PWR42,#PWR48,#PWR70-71,#PWR76,#PWR78,D1,H1-4,Q1,Q5,R23-25,R27,TP1-3,U7,U10,U14",
+    "used_designators": "#PWR11,#PWR34,#PWR36,#PWR40,#PWR42-43,#PWR48,#PWR70-71,#PWR76,#PWR78,D1,H1-4,Q1,Q5,R23-25,R27,TP1-3,U7,U10,U14",
     "variants": []
   },
   "sheets": [
